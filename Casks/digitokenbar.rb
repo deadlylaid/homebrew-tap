@@ -1,6 +1,6 @@
 cask "digitokenbar" do
-  version "0.2.0"
-  sha256 "8e7123d904a5bfee5904373455fcf783142a70b98b75de19feef76cdf01b1ea1"
+  version "0.3.0"
+  sha256 "ecf02b29aaf31ee82bc598f19633a266a5b7718b4d8d7f8f2a5eab40c8b45c82"
 
   url "https://github.com/deadlylaid/DigiTokenBar/releases/download/v#{version}/DigiTokenBar.zip"
   name "DigiTokenBar"
